@@ -24,7 +24,7 @@
     },
     {
       "path": ".claude/hooks/pre-bash-gate.sh",
-      "sha256": "5c4dfdfc732a7a273c420ad049e7b52dc6a92eb7f0792b88752588fa2a2852f1"
+      "sha256": "343a768b9be2d9ba98ba5188fe6d76119a4792917647d81e12f4d37bc8311844"
     },
     {
       "path": ".claude/hooks/pre-commit-deploy-doc.sh",
@@ -56,7 +56,7 @@
     },
     {
       "path": ".claude/hooks/subagent-stop-record.sh",
-      "sha256": "e46ffbaa5f5e6e11e3d0289fe88a310e52fa7e0d6c27ef9e9ad35c9fbaf390d6"
+      "sha256": "8d7d4029cf8abdae295b814351d41e4b15a5f2f1a8e794de2090b55e92edfd70"
     },
     {
       "path": ".claude/rules/project/harness-vars.md",
